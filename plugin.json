@@ -1,0 +1,17 @@
+{
+  "name": "str-board-meeting-deck-preparation",
+  "displayName": "Preparing Action-Oriented Board Decks and Pre-Read Memos (Chuẩn bị tài liệu họp Hội đồng quản trị (Board Deck) và bản đọc trước hiệu quả)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/str-board-meeting-deck-preparation",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Preparing Action-Oriented Board Decks and Pre-Read Memos | Chuẩn bị tài liệu họp Hội đồng quản trị (Board Deck) và bản đọc trước hiệu quả - Chuẩn bị bộ tài liệu họp Hội đồng quản trị",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply str-board-meeting-deck-preparation (Chuẩn bị tài liệu họp Hội đồng quản trị (Board Deck) và bản đọc trước hiệu quả) to my current task",
+    "Validate inputs and checklist for str-board-meeting-deck-preparation"
+  ]
+}
